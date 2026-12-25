@@ -33,8 +33,6 @@ I'm an electrical engineering student passionate about building intelligent hard
 **Technical Experience**
 
 - Embedded firmware development
-- Analog and digital circuit design
-- Digital signal processing
 - PID control and sensor fusion
 - TinyML and edge computing
 - PCB design and soldering
@@ -45,39 +43,27 @@ I'm an electrical engineering student passionate about building intelligent hard
 
 ### [WaveLink — AI-Powered Gesture Controller](https://github.com/clarkenoel/WaveLink)
 
-3rd Place — UF Hardware Hack
-
 A wearable gesture recognition system that utilizes on-device machine learning to control physical devices through hand movements.
-
-- Raspberry Pi Pico 2 WH and MPU6050
-- 29 ms inference processing time
-- Wireless UDP communication
-- FFT-based signal processing and neural network classification
-
 **Technologies:** C++, TinyML, Edge Impulse, Arduino, CAD
 
 ### [Okanegotchi — Interactive Finance Companion](https://github.com/taliyadenis/Okanegotchi)
 
-Developed during KnightHacks, Okanegotchi combines personal finance tracking with an interactive handheld virtual pet.
-
+Okanegotchi combines personal finance tracking with an interactive handheld virtual pet.
 **Technologies:** ESP32-S3, C++, NFC, TFT display
 
 ### Self-Balancing Robot
 
 A two-wheeled robotic platform utilizing real-time sensor feedback, complementary filtering, and PID control to maintain balance.
-
 **Technologies:** Arduino, C++, MPU6050, PID Control
 
 ### 6-Axis Robotic Arm
 
 A robotic arm project focused on electrical integration, power distribution, and actuator control.
-
 **Technologies:** Robotics, Circuit Design, Microcontrollers
 
 ### Analog Audio Signal Processing System
 
 An analog signal processing system incorporating frequency filtering, amplification, peak detection, and comparator circuits.
-
 **Technologies:** LTspice, PCB Design, Analog Electronics, Oscilloscope Testing
 
 ## Engineering Leadership
