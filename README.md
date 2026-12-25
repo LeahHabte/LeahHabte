@@ -7,7 +7,7 @@
 
 I'm an electrical engineering student passionate about building intelligent hardware systems at the intersection of electronics, software, and robotics. My interests include embedded systems, circuit design, digital signal processing, and robotics.
 
-## 💻 Technical Skills
+## Technical Skills
 
 **Programming Languages**
 
@@ -41,11 +41,11 @@ I'm an electrical engineering student passionate about building intelligent hard
 - Hardware prototyping and testing
 - I2C and wireless communication
 
-## 🚀 Featured Projects
+## Featured Projects
 
 ### [WaveLink — AI-Powered Gesture Controller](https://github.com/clarkenoel/WaveLink)
 
-🏆 3rd Place — UF Hardware Hack
+3rd Place — UF Hardware Hack
 
 A wearable gesture recognition system that utilizes on-device machine learning to control physical devices through hand movements.
 
@@ -80,7 +80,7 @@ An analog signal processing system incorporating frequency filtering, amplificat
 
 **Technologies:** LTspice, PCB Design, Analog Electronics, Oscilloscope Testing
 
-## ⚡ Engineering Leadership
+## Engineering Leadership
 
 **National Society of Black Engineers (NSBE) — Design Team**
 
@@ -88,22 +88,7 @@ An analog signal processing system incorporating frequency filtering, amplificat
 - Organize technical workshops covering soldering, 3D modeling, and GitHub.
 - Support members in developing functional hardware and software systems.
 
-## 🌱 Currently Exploring
-
-- Embedded systems and real-time firmware
-- Autonomous robotics
-- Electrical systems design
-- Edge AI and machine learning
-- Aerospace electronics
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=LeahHabte&show_icons=true&theme=transparent&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LeahHabte&layout=compact&theme=transparent&hide_border=true" height="165" />
-</p>
-
-## 🤝 Let's Connect
+## Let's Connect
 
 I'm always interested in collaborating on engineering projects, exploring new technologies, and connecting with others passionate about hardware and software development.
 
